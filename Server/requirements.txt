@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+opencv-python
+numpy
+ultralytics
+supervision
+mysql-connector-python
+deepface
+tf-keras
+# ── BLIP captioning ─────────────────────
+transformers>=4.35.0
+torch
+Pillow
+# ── Face recognition ────────────────────────────────────────────
+# DeepFace (already in deps above) handles face recognition via Facenet512.
+# InsightFace was removed: it requires Microsoft C++ Build Tools on Windows.
